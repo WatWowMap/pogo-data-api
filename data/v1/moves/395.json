@@ -4,7 +4,7 @@
   "proto": "BLEAKWIND_STORM",
   "fast": false,
   "type": 3,
-  "pvpPower": 60,
+  "pvpPower": 70,
   "pvpEnergyDelta": -45,
   "pvpBuffs": {
     "targetAttackStatStageChange": -1,

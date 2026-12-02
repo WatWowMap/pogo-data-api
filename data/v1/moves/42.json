@@ -4,7 +4,7 @@
   "proto": "HEAT_WAVE",
   "fast": false,
   "type": 10,
-  "pvpPower": 75,
+  "pvpPower": 85,
   "pvpEnergyDelta": -45,
   "power": 95,
   "durationMs": 3000,

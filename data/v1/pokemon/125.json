@@ -7,12 +7,15 @@
   ],
   "quickMoves": [
     205,
-    207
+    207,
+    208
   ],
   "chargedMoves": [
+    28,
     77,
     78,
-    79
+    79,
+    251
   ],
   "eliteQuickMoves": [],
   "eliteChargedMoves": [],

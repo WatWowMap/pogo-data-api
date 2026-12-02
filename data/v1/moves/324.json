@@ -4,8 +4,8 @@
   "proto": "SYNCHRONOISE",
   "fast": false,
   "type": 14,
-  "pvpPower": 80,
-  "pvpEnergyDelta": -50,
+  "pvpPower": 65,
+  "pvpEnergyDelta": -35,
   "power": 80,
   "durationMs": 2500,
   "energyDelta": -50

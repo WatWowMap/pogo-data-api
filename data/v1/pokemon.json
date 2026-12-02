@@ -652,7 +652,8 @@
     ],
     "quickMoves": [
       202,
-      230
+      230,
+      283
     ],
     "chargedMoves": [
       39,
@@ -2952,7 +2953,8 @@
       87,
       108,
       125,
-      301
+      301,
+      382
     ],
     "eliteQuickMoves": [
       222
@@ -9580,7 +9582,8 @@
       78,
       107,
       108,
-      284
+      284,
+      391
     ],
     "eliteQuickMoves": [
       221
@@ -9890,12 +9893,15 @@
     ],
     "quickMoves": [
       205,
-      207
+      207,
+      208
     ],
     "chargedMoves": [
+      28,
       77,
       78,
-      79
+      79,
+      251
     ],
     "eliteQuickMoves": [],
     "eliteChargedMoves": [],
@@ -11012,6 +11018,7 @@
     ],
     "chargedMoves": [
       62,
+      106,
       107,
       259
     ],
@@ -14199,6 +14206,7 @@
       13
     ],
     "quickMoves": [
+      205,
       221,
       249
     ],
@@ -14583,6 +14591,7 @@
       6
     ],
     "quickMoves": [
+      207,
       227,
       243
     ],
@@ -23255,7 +23264,8 @@
       246,
       268,
       310,
-      471
+      471,
+      488
     ],
     "eliteQuickMoves": [],
     "eliteChargedMoves": [],
@@ -27115,6 +27125,7 @@
       261
     ],
     "chargedMoves": [
+      64,
       89,
       105,
       259,
@@ -29340,7 +29351,8 @@
     "chargedMoves": [
       32,
       247,
-      252
+      252,
+      372
     ],
     "eliteQuickMoves": [],
     "eliteChargedMoves": [
@@ -29409,6 +29421,7 @@
     ],
     "chargedMoves": [
       31,
+      39,
       40,
       247
     ],
@@ -30945,6 +30958,7 @@
       42,
       245,
       256,
+      317,
       341
     ],
     "eliteQuickMoves": [
@@ -35575,7 +35589,8 @@
       111,
       273,
       277,
-      293
+      293,
+      488
     ],
     "eliteQuickMoves": [],
     "eliteChargedMoves": [],
@@ -43271,11 +43286,13 @@
       11
     ],
     "quickMoves": [
+      207,
       227,
       230
     ],
     "chargedMoves": [
       62,
+      64,
       131,
       284,
       383
@@ -46035,12 +46052,15 @@
     ],
     "quickMoves": [
       206,
-      225
+      225,
+      250
     ],
     "chargedMoves": [
       35,
+      58,
       79,
-      279
+      279,
+      306
     ],
     "eliteQuickMoves": [],
     "eliteChargedMoves": [],
@@ -46117,6 +46137,8 @@
       83,
       279,
       303,
+      306,
+      353,
       383
     ],
     "eliteQuickMoves": [
@@ -46877,6 +46899,7 @@
     "chargedMoves": [
       33,
       88,
+      123,
       284,
       383
     ],
@@ -50912,6 +50935,7 @@
     "chargedMoves": [
       24,
       101,
+      125,
       279
     ],
     "eliteQuickMoves": [],
@@ -50996,6 +51020,7 @@
       16,
       101,
       116,
+      125,
       270
     ],
     "eliteQuickMoves": [],
@@ -53108,7 +53133,8 @@
       62,
       63,
       83,
-      127
+      127,
+      353
     ],
     "eliteQuickMoves": [],
     "eliteChargedMoves": [],
@@ -54403,7 +54429,8 @@
       131,
       254,
       276,
-      279
+      279,
+      488
     ],
     "eliteQuickMoves": [],
     "eliteChargedMoves": [],
@@ -58605,7 +58632,8 @@
       70,
       258,
       304,
-      393
+      393,
+      488
     ],
     "eliteQuickMoves": [],
     "eliteChargedMoves": [],
@@ -58669,7 +58697,8 @@
       11
     ],
     "quickMoves": [
-      243
+      243,
+      616
     ],
     "chargedMoves": [
       276
@@ -59318,6 +59347,7 @@
       274
     ],
     "chargedMoves": [
+      42,
       82,
       125,
       277,
@@ -63338,11 +63368,14 @@
     ],
     "quickMoves": [
       202,
-      206
+      206,
+      250
     ],
     "chargedMoves": [
+      26,
       78,
-      279
+      279,
+      353
     ],
     "eliteQuickMoves": [],
     "eliteChargedMoves": [],
@@ -70565,6 +70598,7 @@
     "chargedMoves": [
       62,
       63,
+      246,
       259
     ],
     "eliteQuickMoves": [],
@@ -73337,6 +73371,7 @@
     "chargedMoves": [
       45,
       256,
+      391,
       471
     ],
     "eliteQuickMoves": [],

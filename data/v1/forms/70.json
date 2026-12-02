@@ -10,8 +10,10 @@
   ],
   "chargedMoves": [
     32,
+    64,
     79,
-    259
+    259,
+    304
   ],
   "eliteChargedMoves": [],
   "types": [

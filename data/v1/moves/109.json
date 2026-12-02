@@ -5,7 +5,7 @@
   "fast": false,
   "type": 14,
   "pvpPower": 90,
-  "pvpEnergyDelta": -45,
+  "pvpEnergyDelta": -50,
   "power": 95,
   "durationMs": 2500,
   "energyDelta": -50

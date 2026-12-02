@@ -5,7 +5,7 @@
   "fast": false,
   "type": 15,
   "pvpPower": 60,
-  "pvpEnergyDelta": -45,
+  "pvpEnergyDelta": -40,
   "pvpBuffs": {
     "attackerAttackStatStageChange": 1,
     "buffActivationChance": 1
