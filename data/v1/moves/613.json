@@ -2,5 +2,11 @@
   "moveId": 613,
   "moveName": "Multi Attack Dark",
   "proto": "MULTI_ATTACK_DARK",
-  "fast": false
+  "fast": false,
+  "type": 17,
+  "pvpPower": 75,
+  "pvpEnergyDelta": -40,
+  "power": 125,
+  "durationMs": 3000,
+  "energyDelta": -33
 }

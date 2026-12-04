@@ -2,5 +2,11 @@
   "moveId": 604,
   "moveName": "Multi Attack Ghost",
   "proto": "MULTI_ATTACK_GHOST",
-  "fast": false
+  "fast": false,
+  "type": 8,
+  "pvpPower": 75,
+  "pvpEnergyDelta": -40,
+  "power": 125,
+  "durationMs": 3000,
+  "energyDelta": -33
 }

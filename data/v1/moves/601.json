@@ -2,5 +2,11 @@
   "moveId": 601,
   "moveName": "Multi Attack Ground",
   "proto": "MULTI_ATTACK_GROUND",
-  "fast": false
+  "fast": false,
+  "type": 5,
+  "pvpPower": 75,
+  "pvpEnergyDelta": -40,
+  "power": 125,
+  "durationMs": 3000,
+  "energyDelta": -33
 }

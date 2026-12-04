@@ -2,5 +2,11 @@
   "moveId": 608,
   "moveName": "Multi Attack Grass",
   "proto": "MULTI_ATTACK_GRASS",
-  "fast": false
+  "fast": false,
+  "type": 12,
+  "pvpPower": 75,
+  "pvpEnergyDelta": -40,
+  "power": 125,
+  "durationMs": 3000,
+  "energyDelta": -33
 }

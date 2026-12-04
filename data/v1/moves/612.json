@@ -2,5 +2,11 @@
   "moveId": 612,
   "moveName": "Multi Attack Dragon",
   "proto": "MULTI_ATTACK_DRAGON",
-  "fast": false
+  "fast": false,
+  "type": 16,
+  "pvpPower": 75,
+  "pvpEnergyDelta": -40,
+  "power": 125,
+  "durationMs": 3000,
+  "energyDelta": -33
 }

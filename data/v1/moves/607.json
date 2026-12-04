@@ -2,5 +2,11 @@
   "moveId": 607,
   "moveName": "Multi Attack Water",
   "proto": "MULTI_ATTACK_WATER",
-  "fast": false
+  "fast": false,
+  "type": 11,
+  "pvpPower": 75,
+  "pvpEnergyDelta": -40,
+  "power": 125,
+  "durationMs": 3000,
+  "energyDelta": -33
 }

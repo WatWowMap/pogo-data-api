@@ -2,5 +2,11 @@
   "moveId": 610,
   "moveName": "Multi Attack Psychic",
   "proto": "MULTI_ATTACK_PSYCHIC",
-  "fast": false
+  "fast": false,
+  "type": 14,
+  "pvpPower": 75,
+  "pvpEnergyDelta": -40,
+  "power": 125,
+  "durationMs": 3000,
+  "energyDelta": -33
 }

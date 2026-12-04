@@ -2,5 +2,11 @@
   "moveId": 600,
   "moveName": "Multi Attack Poison",
   "proto": "MULTI_ATTACK_POISON",
-  "fast": false
+  "fast": false,
+  "type": 4,
+  "pvpPower": 75,
+  "pvpEnergyDelta": -40,
+  "power": 125,
+  "durationMs": 3000,
+  "energyDelta": -33
 }

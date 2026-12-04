@@ -2,5 +2,11 @@
   "moveId": 609,
   "moveName": "Multi Attack Electric",
   "proto": "MULTI_ATTACK_ELECTRIC",
-  "fast": false
+  "fast": false,
+  "type": 13,
+  "pvpPower": 75,
+  "pvpEnergyDelta": -40,
+  "power": 125,
+  "durationMs": 3000,
+  "energyDelta": -33
 }
