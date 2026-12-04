@@ -1,5 +1,30 @@
 {
   "formName": "Paldea Winter 2026 01",
   "proto": "WOOPER_PALDEA_WINTER_2026_01",
-  "formId": 3370
+  "formId": 3370,
+  "isCostume": true,
+  "height": 0.41,
+  "weight": 11,
+  "quickMoves": [
+    216,
+    224
+  ],
+  "chargedMoves": [
+    26,
+    91,
+    131
+  ],
+  "types": [
+    4,
+    5
+  ],
+  "evolutions": [
+    {
+      "evoId": 980,
+      "formId": 3371,
+      "candyCost": 50
+    }
+  ],
+  "purificationDust": 3000,
+  "purificationCandy": 3
 }

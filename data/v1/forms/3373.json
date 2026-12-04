@@ -1,5 +1,8 @@
 {
   "formName": "Winter 2026 01",
   "proto": "TANGROWTH_WINTER_2026_01",
-  "formId": 3373
+  "formId": 3373,
+  "isCostume": true,
+  "purificationDust": 3000,
+  "purificationCandy": 3
 }

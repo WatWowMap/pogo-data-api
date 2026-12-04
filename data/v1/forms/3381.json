@@ -1,5 +1,8 @@
 {
   "formName": "Gotour 2027 A",
   "proto": "PIKACHU_GOTOUR_2027_A",
-  "formId": 3381
+  "formId": 3381,
+  "isCostume": true,
+  "eliteQuickMoves": [],
+  "eliteChargedMoves": []
 }

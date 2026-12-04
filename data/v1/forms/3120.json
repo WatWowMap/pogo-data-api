@@ -6,7 +6,8 @@
     {
       "evoId": 773,
       "formId": 2689,
-      "candyCost": 200
+      "candyCost": 50,
+      "questRequirement": "SILVALLY_EVOLUTION_QUEST"
     }
   ]
 }
