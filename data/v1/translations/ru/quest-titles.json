@@ -2695,6 +2695,8 @@
   "quest_title_stats_increased_string_key_singular": "Была повышена характеристика Покемона: {{amount_0}}!",
   "quest_title_steel_poi_spin_plural": "Покрути разные тематические Покестопы типа Сталь ×{{amount_0}}",
   "quest_title_steel_poi_spin_singular": "Покрути 1 тематический Покестоп типа Сталь",
+  "quest_title_summer_splash_2026_spin_campaign_plural": "Покрути Покестопы или Гимы Летний Всплеск ×{{amount_0}}",
+  "quest_title_summer_splash_2026_spin_campaign_singular": "Покрути Покестоп или Гим Летний Всплеск",
   "quest_title_time_left_plural_day_hour_plural": "Заканчивается через {{amount_0}} дн. и {{amount_1}} ч.",
   "quest_title_time_left_plural_day_hour_singular": "Заканчивается через {{amount_0}} дн. и {{amount_1}} час",
   "quest_title_time_left_plural_hour_minute_plural": "Заканчивается через {{amount_0}} ч. и {{amount_1}} мин.",
