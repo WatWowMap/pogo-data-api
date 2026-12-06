@@ -18092,5 +18092,20 @@
     "isCostume": true,
     "eliteQuickMoves": [],
     "eliteChargedMoves": []
+  },
+  {
+    "formName": "Feb 2027",
+    "proto": "BOUNSWEET_FEB_2027",
+    "formId": 3385
+  },
+  {
+    "formName": "Feb 2027",
+    "proto": "STEENEE_FEB_2027",
+    "formId": 3386
+  },
+  {
+    "formName": "Feb 2027",
+    "proto": "TSAREENA_FEB_2027",
+    "formId": 3387
   }
 ]

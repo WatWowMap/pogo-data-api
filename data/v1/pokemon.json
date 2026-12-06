@@ -6363,7 +6363,7 @@
     "ultraBeast": false,
     "buddyGroupNumber": 2,
     "buddyDistance": 3,
-    "buddyMegaEnergy": 15,
+    "buddyMegaEnergy": 75,
     "thirdMoveStardust": 50000,
     "thirdMoveCandy": 50,
     "gymDefenderEligible": true,
@@ -6454,7 +6454,7 @@
     "ultraBeast": false,
     "buddyGroupNumber": 3,
     "buddyDistance": 3,
-    "buddyMegaEnergy": 15,
+    "buddyMegaEnergy": 75,
     "thirdMoveStardust": 50000,
     "thirdMoveCandy": 50,
     "gymDefenderEligible": true,
@@ -15695,7 +15695,7 @@
     "ultraBeast": false,
     "buddyGroupNumber": 3,
     "buddyDistance": 3,
-    "buddyMegaEnergy": 15,
+    "buddyMegaEnergy": 75,
     "thirdMoveStardust": 50000,
     "thirdMoveCandy": 50,
     "gymDefenderEligible": true,
@@ -57974,7 +57974,8 @@
     "genId": 7,
     "generation": "Alola",
     "forms": [
-      3109
+      3109,
+      3385
     ],
     "sizeSettings": [
       {
@@ -58047,7 +58048,8 @@
     "genId": 7,
     "generation": "Alola",
     "forms": [
-      3110
+      3110,
+      3386
     ],
     "sizeSettings": [
       {
@@ -58126,7 +58128,8 @@
     "genId": 7,
     "generation": "Alola",
     "forms": [
-      3111
+      3111,
+      3387
     ],
     "sizeSettings": [
       {

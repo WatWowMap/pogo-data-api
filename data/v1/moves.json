@@ -5899,6 +5899,12 @@
     "energyDelta": 18
   },
   {
+    "moveId": 617,
+    "moveName": "Armor Cannon",
+    "proto": "ARMOR_CANNON",
+    "fast": false
+  },
+  {
     "moveId": 619,
     "moveName": "Vm Move Temp Evolution Mega V0142 Pokemon Aerodactyl",
     "proto": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0142_POKEMON_AERODACTYL",
