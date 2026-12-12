@@ -1,0 +1,8 @@
+{
+  "itemId": 2319,
+  "itemName": "Memory Shard Poison",
+  "proto": "ITEM_MEMORY_SHARD_POISON",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

@@ -1,0 +1,8 @@
+{
+  "itemId": 2314,
+  "itemName": "Memory Shard Flying",
+  "proto": "ITEM_MEMORY_SHARD_FLYING",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

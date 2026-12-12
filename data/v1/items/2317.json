@@ -1,0 +1,8 @@
+{
+  "itemId": 2317,
+  "itemName": "Memory Shard Ground",
+  "proto": "ITEM_MEMORY_SHARD_GROUND",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

@@ -1,0 +1,8 @@
+{
+  "itemId": 2312,
+  "itemName": "Memory Shard Fighting",
+  "proto": "ITEM_MEMORY_SHARD_FIGHTING",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

@@ -1,0 +1,8 @@
+{
+  "itemId": 2316,
+  "itemName": "Memory Shard Grass",
+  "proto": "ITEM_MEMORY_SHARD_GRASS",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

@@ -1,0 +1,8 @@
+{
+  "itemId": 2311,
+  "itemName": "Memory Shard Fairy",
+  "proto": "ITEM_MEMORY_SHARD_FAIRY",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

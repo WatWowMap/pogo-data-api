@@ -1,0 +1,8 @@
+{
+  "itemId": 2310,
+  "itemName": "Memory Shard Electric",
+  "proto": "ITEM_MEMORY_SHARD_ELECTRIC",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

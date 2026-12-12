@@ -1,0 +1,8 @@
+{
+  "itemId": 2309,
+  "itemName": "Memory Shard Dragon",
+  "proto": "ITEM_MEMORY_SHARD_DRAGON",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

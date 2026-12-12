@@ -1,0 +1,8 @@
+{
+  "itemId": 2313,
+  "itemName": "Memory Shard Fire",
+  "proto": "ITEM_MEMORY_SHARD_FIRE",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

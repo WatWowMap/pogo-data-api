@@ -1,0 +1,8 @@
+{
+  "itemId": 2323,
+  "itemName": "Memory Shard Water",
+  "proto": "ITEM_MEMORY_SHARD_WATER",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

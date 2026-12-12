@@ -1,0 +1,8 @@
+{
+  "itemId": 2307,
+  "itemName": "Memory Shard Bug",
+  "proto": "ITEM_MEMORY_SHARD_BUG",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

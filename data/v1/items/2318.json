@@ -1,0 +1,8 @@
+{
+  "itemId": 2318,
+  "itemName": "Memory Shard Ice",
+  "proto": "ITEM_MEMORY_SHARD_ICE",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

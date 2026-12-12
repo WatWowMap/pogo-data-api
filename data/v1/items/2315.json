@@ -1,0 +1,8 @@
+{
+  "itemId": 2315,
+  "itemName": "Memory Shard Ghost",
+  "proto": "ITEM_MEMORY_SHARD_GHOST",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

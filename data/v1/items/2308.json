@@ -1,0 +1,8 @@
+{
+  "itemId": 2308,
+  "itemName": "Memory Shard Dark",
+  "proto": "ITEM_MEMORY_SHARD_DARK",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

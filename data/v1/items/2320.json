@@ -1,0 +1,8 @@
+{
+  "itemId": 2320,
+  "itemName": "Memory Shard Psychic",
+  "proto": "ITEM_MEMORY_SHARD_PSYCHIC",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}

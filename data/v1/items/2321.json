@@ -1,0 +1,8 @@
+{
+  "itemId": 2321,
+  "itemName": "Memory Shard Rock",
+  "proto": "ITEM_MEMORY_SHARD_ROCK",
+  "type": "Evolution Requirement",
+  "category": "Evolution Requirement",
+  "minTrainerLevel": 1
+}
