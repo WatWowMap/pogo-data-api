@@ -5902,7 +5902,17 @@
     "moveId": 617,
     "moveName": "Armor Cannon",
     "proto": "ARMOR_CANNON",
-    "fast": false
+    "fast": false,
+    "type": 10,
+    "pvpPower": 90,
+    "pvpEnergyDelta": -40,
+    "pvpBuffs": {
+      "attackerDefenseStatStageChange": -2,
+      "buffActivationChance": 1
+    },
+    "power": 160,
+    "durationMs": 1500,
+    "energyDelta": -100
   },
   {
     "moveId": 619,
