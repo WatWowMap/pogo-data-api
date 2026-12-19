@@ -4,5 +4,327 @@
   "formId": 2695,
   "types": [
     2
+  ],
+  "formChanges": [
+    {
+      "availableForms": [
+        2689
+      ],
+      "stardustCost": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": []
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2697
+      ],
+      "itemRequirement": 2314,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              599
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2702
+      ],
+      "itemRequirement": 2319,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              600
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2700
+      ],
+      "itemRequirement": 2317,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              601
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2704
+      ],
+      "itemRequirement": 2321,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              602
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2690
+      ],
+      "itemRequirement": 2307,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              603
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2698
+      ],
+      "itemRequirement": 2315,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              604
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2705
+      ],
+      "itemRequirement": 2322,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              605
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2696
+      ],
+      "itemRequirement": 2313,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              606
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2706
+      ],
+      "itemRequirement": 2323,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              607
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2699
+      ],
+      "itemRequirement": 2316,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              608
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2693
+      ],
+      "itemRequirement": 2310,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              609
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2703
+      ],
+      "itemRequirement": 2320,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              610
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2701
+      ],
+      "itemRequirement": 2318,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              611
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2692
+      ],
+      "itemRequirement": 2309,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              612
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2691
+      ],
+      "itemRequirement": 2308,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              613
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availableForms": [
+        2694
+      ],
+      "itemRequirement": 2311,
+      "itemCostCount": 3000,
+      "moveReassignment": {
+        "chargedMoves": [
+          {
+            "existingMoves": [
+              598
+            ],
+            "replacementMoves": [
+              614
+            ]
+          }
+        ]
+      }
+    }
   ]
 }
